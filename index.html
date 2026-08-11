@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>應用列表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft JhengHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .app-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            display: block;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .app-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #1f2937;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .app-description {
+            color: #6b7280;
+            text-align: center;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .app-badges {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .badge {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        .badge-pwa {
+            background: #10b981;
+            color: white;
+        }
+
+        .badge-game {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .badge-ai {
+            background: #8b5cf6;
+            color: white;
+        }
+
+        .badge-offline {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 應用列表</h1>
+
+        <div class="apps-grid">
+            <a href="todo-app.html" class="app-card">
+                <img src="icon-192.png" alt="Todo App" class="app-icon">
+                <div class="app-title">📝 待辦事項 PWA</div>
+                <div class="app-description">
+                    功能完整的待辦事項應用，支援離線使用、可安裝到裝置、本地儲存等現代 PWA 功能
+                </div>
+                <div class="app-badges">
+                    <span class="badge badge-pwa">PWA</span>
+                    <span class="badge badge-offline">離線支援</span>
+                </div>
+            </a>
+
+            <a href="go_game.html" class="app-card">
+                <div class="app-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; font-size: 2em;">
+                    ⚫⚪
+                </div>
+                <div class="app-title">🎮 圍棋遊戲</div>
+                <div class="app-description">
+                    19x19 標準圍棋棋盤，支援雙人對弈和 AI 對戰模式，包含三種難度等級
+                </div>
+                <div class="app-badges">
+                    <span class="badge badge-game">遊戲</span>
+                    <span class="badge badge-ai">AI 對戰</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>所有應用都在本地運行，無需網路連線</p>
+            <p style="margin-top: 10px;">📱 Todo App 可以安裝到您的裝置</p>
+        </div>
+    </div>
+</body>
+</html>
